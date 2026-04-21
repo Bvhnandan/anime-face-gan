@@ -144,5 +144,5 @@ The GAN successfully learned to generate diverse and realistic anime faces with 
 ## Author
 
 **Venkata Harsha Nandan Billala**  
-Junior AI/ML Engineer  
+AIML Developer
 bvhn1355@gmail.com
